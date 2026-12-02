@@ -41,12 +41,11 @@
 
 ## 🎮 Latest game reviews
 
-<!-- BLOG-POST-LIST:START -->
-- [Big Walk](https://paulo-b.github.io/game-reviews/big-walk/) · Such Big Walk, much puzzle, very friends (8/10)
-- [Yellow Taxi Goes Vroom](https://paulo-b.github.io/game-reviews/yellow-taxi-goes-vroom/) · A crazier taxi than Crazy Taxi (9/10)
-- [Another Crab's Treasure](https://paulo-b.github.io/game-reviews/another-crabs-treasure/) · We need to address the crab in the room (8/10)
-- [Mixtape](https://paulo-b.github.io/game-reviews/mixtape/) · The soundtrack has a game (in the good way) (8.5/10)
-- [Everdeep Aurora](https://paulo-b.github.io/game-reviews/everdeep-aurora/) · The potential, like the Everdeep monster, is locked (6/10)
+<!-- BLOG-POST-LIST:START -->- [Big Walk](https://paulo-b.github.io/game-reviews/big-walk/) · Such Big Walk, much puzzle, very friends &lpar;8/10&rpar; 
+- [Yellow Taxi Goes Vroom](https://paulo-b.github.io/game-reviews/yellow-taxi-goes-vroom/) · A crazier taxi than Crazy Taxi &lpar;9/10&rpar; 
+- [Another Crab&#39;s Treasure](https://paulo-b.github.io/game-reviews/another-crabs-treasure/) · We need to address the crab in the room &lpar;8/10&rpar; 
+- [Mixtape](https://paulo-b.github.io/game-reviews/mixtape/) · The soundtrack has a game &lpar;in the good way&rpar; &lpar;8.5/10&rpar; 
+- [Everdeep Aurora](https://paulo-b.github.io/game-reviews/everdeep-aurora/) · The potential, like the Everdeep monster, is locked &lpar;6/10&rpar; 
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All reviews on my site](https://paulo-b.github.io/game-reviews/)
