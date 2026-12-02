@@ -19,5 +19,7 @@ jobs:
         with:
           feed_list: "https://paulo-b.github.io/rss.xml"
           max_post_count: 5
-          template: "- [$title]($url) · $description $newline"
+          template: "- [$title]($url) · $description$newline"
+          tag_post_pre_newline: true
+          disable_html_encoding: true
           commit_message: "docs: update latest game reviews"
