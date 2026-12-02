@@ -1,0 +1,23 @@
+# Fills the "Latest game reviews" list in README.md from the site's RSS feed.
+# Runs daily, and can be started by hand from the Actions tab.
+name: Update latest game reviews
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://paulo-b.github.io/rss.xml"
+          max_post_count: 5
+          template: "- [$title]($url) · $description $newline"
+          commit_message: "docs: update latest game reviews"
