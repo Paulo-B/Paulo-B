@@ -11,13 +11,6 @@
   <a href="https://www.credly.com/badges/caee4814-213f-4363-9192-b9388770a51f"><img src="https://img.shields.io/badge/CKA-Certified-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Certified Kubernetes Administrator"></a>
 </p>
 
-## 🗺️ About me
-
-- ☁️ Designing **Azure** infrastructure, CI/CD and DevOps practices for teams that need them
-- ☸️ Building and running **Kubernetes** clusters across Rancher on-prem, EKS and AKS
-- 🔁 Continuous delivery with **Argo CD** and **Flux CD**
-- 🎮 Outside of work: gaming, travelling, chess, or somewhere out in nature
-
 ## 🧰 Toolbox
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
